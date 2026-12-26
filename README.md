@@ -15,6 +15,8 @@
 
 [Live Demo](https://farmwise.gangadharsivaneni.tech) · [Demo Video](public/videos/farmwise-demo.mp4) · [Report a Bug](https://github.com/gangadhar-sivaneni/farmwise/issues)
 
+<img src="docs/screenshot.png" alt="FarmWise home page" width="100%">
+
 </div>
 
 ---
